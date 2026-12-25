@@ -82,7 +82,8 @@ footer a{color:var(--accent)}
 .pill .q{font-size:1.5rem;text-transform:uppercase}
 .pill .a{font-size:1rem;line-height:1.35;transform:translateY(100%);opacity:0}
 .pill.open{background:#fff;color:var(--primary)}
-.pill.open .q{transform:translateY(-100%);opacity:0}
+.pill.open .q{bottom:auto;height:3.2rem;font-size:1rem}
+.pill.open .a{top:2.8rem;align-content:start}
 .pill.open .a{transform:none;opacity:1}
 /* reviews */
 .reviews{--c:var(--accent);background:var(--accent);z-index:6;flex-direction:column;justify-content:center;text-align:center}
