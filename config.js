@@ -75,10 +75,10 @@ window.SITE = {
     ]
   },
   faq: [
-    { q: "Ye product kya hai?", a: "Apna jawab yahan likho." },
-    { q: "Iska taste kaisa hai?", a: "Apna jawab yahan likho." },
-    { q: "Kab piyein?", a: "Apna jawab yahan likho." },
-    { q: "Kahan milega?", a: "Apna jawab yahan likho." }
+    { q: "Ye product kya hai?", a: "Ye ek ready-to-drink beverage hai. (Sample jawab)" },
+    { q: "Iska taste kaisa hai?", a: "Taazgi bhara aur halka meetha. (Sample jawab)" },
+    { q: "Kab piyein?", a: "Kaam ke break mein, safar mein ya khaane ke saath. (Sample jawab)" },
+    { q: "Kahan milega?", a: "Order button se ya hume email karke. (Sample jawab)" }
   ],
   // NOTE: ye sirf sample cards hain. Live karne se pehle asli customers ke reviews daalo,
   // aur har asli review mein  sample: false  kar do (ya reviews: [] se section hata do).

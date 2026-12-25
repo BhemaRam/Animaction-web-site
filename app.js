@@ -32,6 +32,12 @@ const rows = [0, 1, 2, 3].map(r => {
         const open = !p.classList.contains('open');
         $$('.pill.open').forEach(o => { o.classList.remove('open'); o.setAttribute('aria-expanded', 'false'); });
         p.classList.toggle('open', open); p.setAttribute('aria-expanded', open);
+        if (open) {   // khula hua button screen ke beech mein aa jaata hai
+          const r = p.getBoundingClientRect();
+          o.track.style.transition = calm ? '' : 'transform .5s';
+          o.x += r.left + r.width / 2 - innerWidth / 2;
+          setTimeout(() => o.track.style.transition = '', 550);
+        }
       };
       set.append(p);
     }
