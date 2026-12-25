@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOURBRAND</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader"><span></span></div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<header>
+  <a href="#home" class="logo" data-t="brand"></a>
+  <nav><a href="#about">About</a><a href="#inside">Ingredients</a><a href="#faq">FAQ</a></nav>
+  <a href="#order" class="btn small" data-t="cta.button"></a>
+</header>
+<canvas id="stage" aria-hidden="true"></canvas>
+<main>
+  <section id="home" class="hero" data-bottle="hero">
+    <div class="copy">
+      <p class="kicker" data-t="hero.kicker"></p>
+      <h1 data-t="hero.title"></h1>
+      <p data-t="hero.text"></p>
+      <a href="#about" class="btn" data-t="hero.button"></a>
+    </div>
+    <div class="blob b1" data-speed="0.25"></div><div class="blob b2" data-speed="-0.18"></div>
+  </section>
+  <div class="ribbon" aria-hidden="true"><div id="marquee"></div></div>
+  <section id="about" class="about" data-bottle="about">
+    <div class="copy reveal"><h2 data-t="about.title"></h2><p data-t="about.text"></p></div>
+  </section>
+  <section id="inside" class="inside wave" data-bottle="inside">
+    <div class="copy reveal"><h2 data-t="ingredients.title"></h2><ul id="ingredients"></ul></div>
+  </section>
+  <section class="hscroll wave" id="hscroll">
+    <div class="pin"><div class="track" id="features"></div></div>
+  </section>
+  <section class="orbit wave" id="orbit">
+    <div class="pin"><canvas id="ring" aria-hidden="true"></canvas><h2 data-t="orbit.title"></h2></div>
+  </section>
+  <section class="work wave" id="work">
+    <div class="pin">
+      <div class="work-head">
+        <div><p class="kicker" data-t="work.kicker"></p><h2><span data-t="work.title"></span> <span class="hl" data-t="work.accent"></span></h2></div>
+        <button type="button" id="allBtn"></button>
+        <i class="line"><b id="workBar"></b></i>
+      </div>
+      <div id="projects"></div>
+    </div>
+  </section>
+  <section class="steps" id="steps">
+    <div class="pin">
+      <canvas id="dots" aria-hidden="true"></canvas>
+      <div class="step-copy">
+        <p class="kicker" data-t="steps.kicker"></p>
+        <div id="stepText" aria-live="polite"><b></b><h2></h2><p></p></div>
+        <div id="stepNav"></div>
+      </div>
+    </div>
+  </section>
+  <section class="focus" id="focus">
+    <h2><span data-t="inside.title"></span> <span class="hl" data-t="inside.accent"></span> <span data-t="inside.after"></span></h2>
+    <div class="stage3" id="slider" role="region" aria-roledescription="carousel" aria-label="Khaasiyat" tabindex="0"></div>
+    <div class="ctrl"><button type="button" id="prev" aria-label="Pichhla">←</button><div id="pips"></div><button type="button" id="next" aria-label="Agla">→</button></div>
+  </section>
+  <section id="faq" class="faq wave"><h2>FAQ</h2><p class="hint">Jawab dekhne ke liye button dabao</p><div id="faqs"></div></section>
+  <section id="reviews" class="reviews wave"><h2 class="reveal" data-t="reviews.title"></h2><div id="cards"></div></section>
+  <section id="order" class="order wave">
+    <h2 class="reveal" data-t="cta.title"></h2>
+    <button class="btn big magnetic" id="buy" data-t="cta.button"></button>
+    <p id="soon" role="status"></p>
+  </section>
+</main>
+<dialog id="modal" aria-label="Details"><button type="button" class="close" aria-label="Band karein">✕</button><div id="modalBody"></div></dialog>
+<footer class="wave"><b data-t="brand"></b><a id="mail"></a></footer>
+<script src="three.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="slider.js"></script>
+</body>
+</html>
